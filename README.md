@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## String
@@ -68,6 +69,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0724-find-pivot-index) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -141,12 +143,15 @@
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 ## Design
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
