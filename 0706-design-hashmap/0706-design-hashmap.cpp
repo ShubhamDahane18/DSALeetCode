@@ -1,23 +1,46 @@
 class MyHashMap {
 public:
-    vector<int> mpp;
-    int SIZE;
+    int SIZE = 15000;
+    vector<list<pair<int, int>>> mpp;
     MyHashMap() {
-        SIZE = 1e6 + 1;
         mpp.resize(SIZE);
-        fill(mpp.begin(), mpp.end(), -1);
     }
     
+    int hash(int key){
+        return key % SIZE;
+    }
+
     void put(int key, int value) {
-        mpp[key] = value;
+        int h = hash(key);
+        for(auto &x: mpp[h]){
+            if(x.first == key){
+                x.second = value;
+                return;
+            }
+        }
+
+        mpp[h].push_back({key, value});
     }
     
     int get(int key) {
-        return mpp[key];
+        int h = hash(key);
+        for(auto &x: mpp[h]){
+            if(x.first == key){
+                return x.second;
+            }
+        }
+
+        return -1;
     }
     
     void remove(int key) {
-        mpp[key] = -1;
+        int h = hash(key);
+        for(auto it = mpp[h].begin(); it != mpp[h].end(); it++){
+            if(it -> first == key){
+                mpp[h].erase(it);
+                return;
+            }
+        }
     }
 };
 
