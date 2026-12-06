@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
@@ -60,6 +61,7 @@
 | [0053-maximum-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0283-move-zeroes) |
@@ -154,4 +156,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
