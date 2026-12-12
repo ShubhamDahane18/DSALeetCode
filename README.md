@@ -29,6 +29,7 @@
 | [0624-maximum-distance-in-arrays](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0624-maximum-distance-in-arrays) |
 | [0649-dota2-senate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0649-dota2-senate) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [0724-find-pivot-index](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0724-find-pivot-index) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -105,6 +107,7 @@
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -139,6 +142,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
