@@ -11,6 +11,7 @@
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## String
@@ -55,6 +56,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0283-move-zeroes) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Array
 |  |
 | ------- |
@@ -76,6 +78,7 @@
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0724-find-pivot-index) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -107,6 +110,7 @@
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
