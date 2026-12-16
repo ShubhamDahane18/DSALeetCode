@@ -86,6 +86,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0374-guess-number-higher-or-lower](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Prefix Sum
@@ -174,4 +175,8 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
