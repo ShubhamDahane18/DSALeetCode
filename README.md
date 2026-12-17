@@ -11,6 +11,7 @@
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
+| [1207-unique-number-of-occurrences](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -78,6 +79,7 @@
 | [0705-design-hashset](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0724-find-pivot-index) |
+| [1207-unique-number-of-occurrences](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
