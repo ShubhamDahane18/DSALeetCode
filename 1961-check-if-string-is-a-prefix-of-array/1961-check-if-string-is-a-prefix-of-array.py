@@ -10,5 +10,7 @@ class Solution:
             if check == s:
                 return True
             
+            if len(check) >= len(s):
+                return False
         
         return False
