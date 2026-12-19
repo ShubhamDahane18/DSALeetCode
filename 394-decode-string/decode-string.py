@@ -23,13 +23,14 @@ class Solution:
                 currNum = 0
             
             elif ch == ']':
-                repeat = numSt[-1]
-                numSt.pop()
-                # repeat = numSt.pop()
+                # repeat = numSt[-1]
+                # numSt.pop()
 
-                prevStr = strSt[-1]
-                strSt.pop()
-                # prevStr = strSt.top()
+                # prevStr = strSt[-1]
+                # strSt.pop()
+
+                repeat = numSt.pop()
+                prevStr = strSt.pop()
 
                 currStr = prevStr + (currStr * repeat)
         
