@@ -9,6 +9,10 @@ public:
             if(temp == s){
                 return true;
             }
+
+            if(temp.length() >= s.length()){
+                return false;
+            }
         }
 
         return false;
