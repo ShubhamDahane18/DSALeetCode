@@ -23,6 +23,7 @@
 | [0649-dota2-senate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0649-dota2-senate) |
 | [1021-remove-outermost-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 ## Greedy
 |  |
@@ -58,6 +59,7 @@
 | [0283-move-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0283-move-zeroes) |
 | [0658-find-k-closest-elements](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0658-find-k-closest-elements) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Array
 |  |
 | ------- |
@@ -82,6 +84,7 @@
 | [0724-find-pivot-index](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0724-find-pivot-index) |
 | [1207-unique-number-of-occurrences](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
