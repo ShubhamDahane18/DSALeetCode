@@ -20,6 +20,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0394-decode-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0394-decode-string) |
 | [0649-dota2-senate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0649-dota2-senate) |
 | [1021-remove-outermost-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -125,6 +126,7 @@
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0394-decode-string) |
 | [1021-remove-outermost-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Tree
@@ -188,4 +190,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0374-guess-number-higher-or-lower) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
