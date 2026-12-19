@@ -152,6 +152,7 @@
 ## Database
 |  |
 | ------- |
+| [0511-game-play-analysis-i](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0511-game-play-analysis-i) |
 | [1193-monthly-transactions-i](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1193-monthly-transactions-i) |
 ## Math
 |  |
