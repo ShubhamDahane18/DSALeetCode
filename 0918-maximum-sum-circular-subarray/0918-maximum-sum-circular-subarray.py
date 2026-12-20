@@ -8,7 +8,10 @@ class Solution:
         currMaxSum = nums[0]
         maxSum = nums[0]
 
-        total = sum(nums)
+        # total = sum(nums)
+        total = 0
+        for num in nums:
+            total += num
 
         for i in range(1, n):
             currMinSum = min(nums[i], currMinSum + nums[i])
