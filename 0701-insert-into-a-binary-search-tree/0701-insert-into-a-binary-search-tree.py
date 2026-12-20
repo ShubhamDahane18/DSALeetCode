@@ -10,20 +10,9 @@ class Solution:
         if root is None:
             return TreeNode(val)
         
-        curr = root
-
-        while True:
-
-            if val < curr.val:
-                if curr.left is None:
-                    curr.left = TreeNode(val)
-                    break
-                curr = curr.left
-
-            else:
-                if curr.right is None:
-                    curr.right = TreeNode(val)
-                    break
-                curr = curr.right
+        if val < root.val:
+            root.left = self.insertIntoBST(root.left, val)
+        else:
+            root.right = self.insertIntoBST(root.right, val)
         
         return root
