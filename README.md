@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
@@ -67,6 +68,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0036-valid-sudoku](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -197,6 +199,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
 ## Interactive
 |  |
