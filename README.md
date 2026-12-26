@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0394-decode-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0394-decode-string) |
 | [0649-dota2-senate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0649-dota2-senate) |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0079-word-search) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -71,6 +73,7 @@
 | [0036-valid-sudoku](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -144,6 +147,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0463-island-perimeter](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0463-island-perimeter) |
@@ -203,6 +207,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0079-word-search) |
 | [0463-island-perimeter](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0463-island-perimeter) |
 ## Interactive
 |  |
