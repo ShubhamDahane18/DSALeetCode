@@ -1,14 +1,12 @@
 class Solution:
     def removeDigit(self, number: str, digit: str) -> str:
-        ans = ""
-
-        for i in range(len(number)):
-
-            if digit == number[i]:
-
-                candidate = number[:i] + number[i + 1:]
-
-                if candidate > ans:
-                    ans = candidate
         
-        return ans
+        n = len(number)
+
+        for i in range(n - 1):
+
+            if digit == number[i] and number[i + 1] > digit:
+                return number[:i] + number[i + 1:]
+        
+        i = number.rfind(digit)
+        return number[:i] + number[i + 1:]
