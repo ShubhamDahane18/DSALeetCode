@@ -27,6 +27,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 ## Greedy
 |  |
@@ -34,6 +35,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0624-maximum-distance-in-arrays](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0624-maximum-distance-in-arrays) |
 | [0649-dota2-senate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0649-dota2-senate) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2405-optimal-partition-of-string](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2405-optimal-partition-of-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -233,4 +235,8 @@
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0463-island-perimeter) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->
