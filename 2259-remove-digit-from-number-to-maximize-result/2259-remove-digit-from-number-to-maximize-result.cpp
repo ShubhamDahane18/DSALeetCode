@@ -1,18 +1,15 @@
 class Solution {
 public:
     string removeDigit(string number, char digit) {
-        string ans = "";
+        int n = number.size();
 
-        for(int i = 0; i < number.size(); i++){
-            if(digit == number[i]){
-                string candidate = number.substr(0, i) + number.substr(i + 1);
-
-                if(candidate > ans){
-                    ans = candidate;
-                }
+        for(int i = 0; i < n - 1; i++){
+            if(digit == number[i] && number[i + 1] > digit){
+                return number.substr(0, i) + number.substr(i + 1);
             }
         }
 
-        return ans;
+        int i = number.rfind(digit);
+        return number.substr(0, i) + number.substr(i + 1);
     }
 };
