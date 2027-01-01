@@ -45,6 +45,7 @@
 | [0053-maximum-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Backtracking
 |  |
@@ -81,6 +82,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/ShubhamDahane18/DSALeetCode/tree/master/0217-contains-duplicate) |
